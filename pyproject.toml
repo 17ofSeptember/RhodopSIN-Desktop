@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rhodopsin"
+version = "1.0.0"
+description = "RhodopSIN - spectral video modulation and frequency analysis research system"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "av>=12.0", "PySide6>=6.6", "pyqtgraph>=0.13", "cryptography>=41"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+semantic = ["sentence-transformers"]
+
+[project.scripts]
+rhodopsin = "rhodopsin.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["rhodopsin*"]
+
+[tool.setuptools.package-data]
+rhodopsin = ["assets/*.png", "assets/*.ico", "assets/flickers/*.flk"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

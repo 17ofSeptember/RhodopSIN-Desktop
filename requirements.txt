@@ -1,0 +1,11 @@
+# RhodopSIN runtime dependencies (Python 3.11+)
+# FFmpeg / ffprobe executables must also be installed and on PATH (or set RHODOPSIN_FFMPEG / RHODOPSIN_FFPROBE).
+numpy>=1.26
+scipy>=1.11
+av>=12.0            # PyAV: decoding with exact presentation timestamps
+PySide6>=6.6        # Qt GUI
+pyqtgraph>=0.13     # real-time plotting
+cryptography>=41   # Blind Recognition Lab: AES-256-GCM vault, scrypt key derivation
+
+# development / testing
+pytest>=7.4

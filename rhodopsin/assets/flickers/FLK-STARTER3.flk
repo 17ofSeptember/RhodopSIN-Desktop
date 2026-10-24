@@ -1,0 +1,47 @@
+{
+  "id": "FLK-STARTER3",
+  "name": "Cool Vignette",
+  "created": "2026-10-23T00:00:00",
+  "description": "Cool chroma flutter in a centre vignette, fading toward the edges.",
+  "tags": [
+    "chroma",
+    "cool",
+    "vignette"
+  ],
+  "schema_version": 1,
+  "layers": [
+    {
+      "id": "l1",
+      "enabled": true,
+      "waveform": "smooth",
+      "rate": 0.62,
+      "depth": 0.5,
+      "softness": 0.7,
+      "colour": "cool",
+      "placement": "vignette",
+      "phase": 0.0,
+      "envelope": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.18,
+            1
+          ],
+          [
+            0.82,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "interpolation": "smooth"
+      }
+    }
+  ],
+  "output_fps_hint": "120"
+}

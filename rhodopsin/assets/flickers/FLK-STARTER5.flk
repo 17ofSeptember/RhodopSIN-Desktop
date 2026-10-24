@@ -1,0 +1,47 @@
+{
+  "id": "FLK-STARTER5",
+  "name": "Gamma Flutter",
+  "created": "2026-10-23T00:00:00",
+  "description": "A fast 40 Hz-class luminance flutter (needs a 120 Hz display to show fully).",
+  "tags": [
+    "gamma",
+    "fast",
+    "luma"
+  ],
+  "schema_version": 1,
+  "layers": [
+    {
+      "id": "l1",
+      "enabled": true,
+      "waveform": "smooth",
+      "rate": 1.0,
+      "depth": 0.45,
+      "softness": 0.6,
+      "colour": "neutral",
+      "placement": "full",
+      "phase": 0.0,
+      "envelope": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.18,
+            1
+          ],
+          [
+            0.82,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "interpolation": "smooth"
+      }
+    }
+  ],
+  "output_fps_hint": "120"
+}

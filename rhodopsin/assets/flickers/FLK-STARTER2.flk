@@ -1,0 +1,47 @@
+{
+  "id": "FLK-STARTER2",
+  "name": "Warm Pulse Edges",
+  "created": "2026-10-23T00:00:00",
+  "description": "Warm, brightness-constant chroma pulse confined to the frame edges.",
+  "tags": [
+    "chroma",
+    "warm",
+    "edges"
+  ],
+  "schema_version": 1,
+  "layers": [
+    {
+      "id": "l1",
+      "enabled": true,
+      "waveform": "soft",
+      "rate": 0.45,
+      "depth": 0.6,
+      "softness": 0.6,
+      "colour": "warm",
+      "placement": "edges",
+      "phase": 0.0,
+      "envelope": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.08,
+            1
+          ],
+          [
+            0.92,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "interpolation": "smooth"
+      }
+    }
+  ],
+  "output_fps_hint": "120"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "FLK-STARTER6",
+  "name": "Double Beat Centre",
+  "created": "2026-10-23T00:00:00",
+  "description": "A two-beat pulse in the centre, with a wavering envelope.",
+  "tags": [
+    "rhythm",
+    "center"
+  ],
+  "schema_version": 1,
+  "layers": [
+    {
+      "id": "l1",
+      "enabled": true,
+      "waveform": "double",
+      "rate": 0.35,
+      "depth": 0.5,
+      "softness": 0.6,
+      "colour": "neutral",
+      "placement": "center",
+      "phase": 0.0,
+      "envelope": {
+        "points": [
+          [
+            0,
+            0.2
+          ],
+          [
+            0.25,
+            1
+          ],
+          [
+            0.5,
+            0.4
+          ],
+          [
+            0.75,
+            1
+          ],
+          [
+            1,
+            0.2
+          ]
+        ],
+        "interpolation": "smooth"
+      }
+    }
+  ],
+  "output_fps_hint": "120"
+}

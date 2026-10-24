@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated example media and experiment outputs (large; regenerate with examples/make_examples.py)
+examples/videos/
+examples/reports/
+runs/
+demo/
+*.mkv
+*.mp4
+*.mov
+*.npz
+
+# Blind Recognition Lab experiment folders / vaults
+*.vault
+brl_experiments/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

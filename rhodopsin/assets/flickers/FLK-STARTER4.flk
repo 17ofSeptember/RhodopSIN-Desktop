@@ -1,0 +1,47 @@
+{
+  "id": "FLK-STARTER4",
+  "name": "Rainbow Drift",
+  "created": "2026-10-23T00:00:00",
+  "description": "A slow RGB colour cycle across the whole frame.",
+  "tags": [
+    "rainbow",
+    "colour",
+    "full"
+  ],
+  "schema_version": 1,
+  "layers": [
+    {
+      "id": "l1",
+      "enabled": true,
+      "waveform": "smooth",
+      "rate": 0.4,
+      "depth": 0.45,
+      "softness": 0.8,
+      "colour": "rainbow",
+      "placement": "full",
+      "phase": 0.0,
+      "envelope": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.08,
+            1
+          ],
+          [
+            0.92,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "interpolation": "smooth"
+      }
+    }
+  ],
+  "output_fps_hint": "120"
+}

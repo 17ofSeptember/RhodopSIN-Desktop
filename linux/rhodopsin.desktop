@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=RhodopSIN
+GenericName=Spectral Video Modulation Research System
+Comment=Temporal and chromatic video modulation with signal verification
+Exec="@APP_DIR@/run_rhodopsin.sh"
+Path=@APP_DIR@
+Icon=@APP_DIR@/rhodopsin/assets/icon_256.png
+Terminal=false
+Categories=AudioVideo;Video;Science;
+StartupWMClass=rhodopsin

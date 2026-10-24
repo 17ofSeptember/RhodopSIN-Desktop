@@ -1,0 +1,46 @@
+{
+  "id": "FLK-STARTER0",
+  "name": "Calm Breath",
+  "created": "2026-10-23T00:00:00",
+  "description": "A slow full-frame brightness swell that rises and settles. Very gentle.",
+  "tags": [
+    "gentle",
+    "luma"
+  ],
+  "schema_version": 1,
+  "layers": [
+    {
+      "id": "l1",
+      "enabled": true,
+      "waveform": "breathe",
+      "rate": 0.2,
+      "depth": 0.45,
+      "softness": 0.9,
+      "colour": "neutral",
+      "placement": "full",
+      "phase": 0.0,
+      "envelope": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.18,
+            1
+          ],
+          [
+            0.82,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "interpolation": "smooth"
+      }
+    }
+  ],
+  "output_fps_hint": "120"
+}
